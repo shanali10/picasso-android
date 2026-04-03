@@ -1,0 +1,4 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#8282E4" /> <!-- Blue color for the unselected radio button -->
+    <size android:width="24dp" android:height="24dp" /> <!-- Adjust the size as needed -->
+</shape>

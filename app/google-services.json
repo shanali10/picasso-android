@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "681904844047",
+    "project_id": "picasso-e80f7",
+    "storage_bucket": "picasso-e80f7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681904844047:android:7fb3abe308f557adb6e27a",
+        "android_client_info": {
+          "package_name": "com.samaitech.picasso"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "681904844047-8b71od5isf4k1100ls3jfk3jqe90bvkc.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmeSTZS0r6zpz0bTobvc0njjHR83J4r0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "681904844047-8b71od5isf4k1100ls3jfk3jqe90bvkc.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
